@@ -25,10 +25,10 @@ p { margin: 0.5rem 0; }
 <h2>Common questions</h2>
 
 <h3>How do I undo an organization?</h3>
-<p>Click Undo at the bottom left, or choose Undo Last Organization in the File menu. Your files go back to where they were. Files that you changed, moved, or deleted in the meantime may be skipped.</p>
+<p>Click Undo at the bottom left, or choose Undo Last Organization in the File menu. Your files go back to where they were. Files that you changed, moved, or deleted in the meantime may be skipped. Files that belong together, such as a movie and its subtitles, are only restored together.</p>
 
 <h3>Why did some files not move?</h3>
-<p>Files that match no rule or category stay where they are. You can see them under Unmatched. FolderPilot also leaves some things alone on purpose, such as code projects, saved web pages, hidden files, unfinished downloads, and files that are only in the cloud.</p>
+<p>Files that match no rule or category stay where they are. You can see them under Unmatched. FolderPilot also leaves some things alone on purpose, such as code and creative projects, saved web pages, hidden files, unfinished downloads, and files that are only in the cloud.</p>
 <p>Files in subfolders are only organized if Include subfolders is turned on.</p>
 
 <h3>What if a file with the same name already exists?</h3>
@@ -47,7 +47,10 @@ p { margin: 0.5rem 0; }
 <p>Local AI needs a Mac with Apple silicon, macOS 26 or later, and Apple Intelligence turned on. Everything else works without it.</p>
 
 <h3>Why did automatic organizing not run?</h3>
-<p>It is part of FolderPilot Pro and only works while the app is open. New files wait for at least a minute after their last change, or 10 minutes if a rule copies them, so that downloads can finish.</p>
+<p>It is part of FolderPilot Pro and only works while the app is open. New files wait for at least a minute after their last change, or 10 minutes if a rule copies them, so that downloads can finish. If you chose to be asked first, a notification tells you that files are ready, and nothing moves until you click Organize.</p>
+
+<h3>Why does a file stay under "Still Changing"?</h3>
+<p>It is still being downloaded or copied, or a file such as "report.pdf.part" from an unfinished download is next to it. Finish the download or delete that file, then scan again.</p>
 
 <h3>How do I take my rules to another Mac?</h3>
 <p>In the File menu, choose Export Rules and Presets. Copy the file to the other Mac, and choose Import Rules and Presets there.</p>
